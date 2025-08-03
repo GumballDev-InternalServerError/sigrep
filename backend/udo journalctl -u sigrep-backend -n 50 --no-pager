@@ -1,0 +1,20 @@
+[0;1;32m●[0m sigrep-backend.service - SIGREP Backend Spring Boot Service
+     Loaded: loaded (]8;;file://app/etc/systemd/system/sigrep-backend.service/etc/systemd/system/sigrep-backend.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Sat 2025-07-05 23:19:55 UTC; 1min 31s ago
+   Main PID: 9286 (java)
+      Tasks: 32 (limit: 4654)
+     Memory: 194.2M (peak: 205.9M)
+        CPU: 13.246s
+     CGroup: /system.slice/sigrep-backend.service
+             └─[0;38;5;245m9286 /usr/bin/java -jar /root/sigrep/backend/target/sigrep-backend-0.0.1-SNAPSHOT.jar[0m
+
+Jul 05 23:20:06 app java[9286]: 2025-07-05T23:20:06.354Z  WARN 9286 --- [sigrep-backend] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+Jul 05 23:20:06 app java[9286]: 2025-07-05T23:20:06.443Z  WARN 9286 --- [sigrep-backend] [           main] .s.s.UserDetailsServiceAutoConfiguration :
+Jul 05 23:20:06 app java[9286]: Using generated security password: c4a4a1f7-5d57-4963-94e7-6846947e7969
+Jul 05 23:20:06 app java[9286]: This generated password is for development use only. Your security configuration must be updated before running your application in production.
+Jul 05 23:20:06 app java[9286]: 2025-07-05T23:20:06.463Z  INFO 9286 --- [sigrep-backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+Jul 05 23:20:08 app java[9286]: 2025-07-05T23:20:08.083Z  INFO 9286 --- [sigrep-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+Jul 05 23:20:08 app java[9286]: 2025-07-05T23:20:08.140Z  INFO 9286 --- [sigrep-backend] [           main] c.s.s.SigrepBackendApplication           : Started SigrepBackendApplication in 11.702 seconds (process running for 12.85)
+Jul 05 23:21:08 app java[9286]: 2025-07-05T23:21:08.112Z  INFO 9286 --- [sigrep-backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+Jul 05 23:21:08 app java[9286]: 2025-07-05T23:21:08.115Z  INFO 9286 --- [sigrep-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+Jul 05 23:21:08 app java[9286]: 2025-07-05T23:21:08.120Z  INFO 9286 --- [sigrep-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms

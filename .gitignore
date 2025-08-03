@@ -1,0 +1,13 @@
+# Ignorar carpetas de compilación
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# Ignorar configuraciones de IDE
+.idea/
+*.iml
+*.log
+
+# Archivos sensibles
+certificados/
+frontend/.env

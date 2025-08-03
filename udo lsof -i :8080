@@ -1,0 +1,20 @@
+[0;1;32m●[0m sigrep-backend.service - SIGREP Backend Spring Boot Service
+     Loaded: loaded (]8;;file://app/etc/systemd/system/sigrep-backend.service/etc/systemd/system/sigrep-backend.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Sat 2025-08-02 03:01:50 UTC; 6min ago
+   Main PID: 557833 (java)
+      Tasks: 32 (limit: 4654)
+     Memory: 200.3M (peak: 208.7M)
+        CPU: 16.309s
+     CGroup: /system.slice/sigrep-backend.service
+             └─[0;38;5;245m557833 /usr/bin/java -jar /root/sigrep/backend/target/sigrep-backend-0.0.1-SNAPSHOT.jar[0m
+
+Aug 02 03:02:04 app java[557833]:         at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:318) ~[postgresql-42.7.7.jar!/:42.7.7]
+Aug 02 03:02:04 app java[557833]:         at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:313) ~[postgresql-42.7.7.jar!/:42.7.7]
+Aug 02 03:02:04 app java[557833]:         at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95) ~[HikariCP-6.3.0.jar!/:na]
+Aug 02 03:02:04 app java[557833]:         at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-6.3.0.jar!/:na]
+Aug 02 03:02:04 app java[557833]:         at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:80) ~[hibernate-core-6.6.18.Final.jar!/:6.6.18.Final]
+Aug 02 03:02:04 app java[557833]:         ... 44 common frames omitted
+Aug 02 03:02:04 app java[557833]: 2025-08-02T03:02:04.677Z  INFO 557833 --- [sigrep-backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Aug 02 03:02:05 app java[557833]: 2025-08-02T03:02:05.503Z  WARN 557833 --- [sigrep-backend] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+Aug 02 03:02:07 app java[557833]: 2025-08-02T03:02:07.059Z  INFO 557833 --- [sigrep-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+Aug 02 03:02:07 app java[557833]: 2025-08-02T03:02:07.087Z  INFO 557833 --- [sigrep-backend] [           main] c.s.s.SigrepBackendApplication           : Started SigrepBackendApplication in 14.754 seconds (process running for 16.305)

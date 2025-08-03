@@ -1,0 +1,50 @@
+@import "tailwindcss" prefix(tw); 
+
+/* 🌐 Personalización de tema: colores, fuentes, breakpoints, etc. */
+@theme {
+  /* Colores personalizados */
+  --color-twitter-blue: #1DA1F2;
+  --color-orange-500: #fa5c2e;
+
+  /* Breakpoints personalizados */
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 976px;
+
+  /* Fuentes personalizadas */
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  --font-custom: "Inter", sans-serif;
+
+  /* Espaciados */
+  --spacing-6: 1.5rem;
+
+  /* Sobrescribir variables por defecto si lo necesitas */
+  /* --color-*: initial; */
+  /* --breakpoint-*: initial; */
+}
+
+/* 🔌 Plugins (ejemplo con DaisyUI si lo instalas) */
+@plugin "daisyui";
+/* @plugin "@tailwindcss/forms"; */
+/* @plugin "@tailwindcss/typography"; */
+
+/* 🧱 Estilos base (si necesitas personalizar etiquetas HTML) */
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+/* 🧩 Componentes reutilizables */
+@layer components {
+  .btn-primary {
+    @apply tw:px-4 tw:py-2 tw:rounded tw:bg-twitter-blue tw:text-white;
+  }
+}
+
+/* 🛠️ Utilidades personalizadas */
+@layer utilities {
+  .text-shadow-md {
+    text-shadow: 0 2px 4px var(--color-orange-500);
+  }
+}
